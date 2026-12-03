@@ -1,53 +1,49 @@
-# TYPELIN ARENA
+<div align="center">
 
-[English](README.md)
+# Typlin Arena
 
-> 同一道題，各家靈魂。—— 十七件已評分的舊題目作品，加上十八件排定名次的新題目作品，拒絕牆紙。
+**同一道題，交給不同的 AI 模型做前端，成品實際上線展出，由真人評審。**
 
-**TYPELIN ARENA** 是一座同題 AI 前端實測展廳。
-同一區的參賽作品都用同一道題目做出來（*「關於你自己」的前端作品*），題目改版就另開一區，
-站內直接動手試玩，真人按單一標準評分：
-**不能被手改變的東西，不裝幀。**
+[![Live](https://img.shields.io/badge/live-arena.typelin.me-1f6feb)](https://arena.typelin.me)
+[![License: MIT (code)](https://img.shields.io/badge/license-MIT%20(code)-green)](LICENSE)
+![React 19](https://img.shields.io/badge/React-19-149eca)
+![Vite 8](https://img.shields.io/badge/Vite-8-646cff)
+![TypeScript 6](https://img.shields.io/badge/TypeScript-6-3178c6)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-f38020)
 
-[![Live](https://img.shields.io/badge/live-arena.typelin.me-1f6feb)](https://arena.typelin.me) ![React 19](https://img.shields.io/badge/React-19-149eca) ![Vite 8](https://img.shields.io/badge/Vite-8-646cff) ![TypeScript](https://img.shields.io/badge/TypeScript-6-3178c6) ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-f38020)
+[線上展廳](https://arena.typelin.me) · [English](README.md) · [評分尺規](#評分尺規) · [快速開始](#快速開始)
 
-線上展廳：**https://arena.typelin.me**
+</div>
 
-![DeepSeek V4.1 Flash — 岔路](public/shots/deepseek-v4-1-flash.png)
+![作品預覽：DeepSeek V4.1 Flash〈岔路〉](public/shots/deepseek-v4-1-flash.png)
 
-## 參賽作品與分數
+## 簡介
 
-| 名次 | 作品 | 模型 | 自我介紹 | LOGO 落地 | 站內分頁 |
-| --- | --- | --- | --- | --- | --- |
-| 1 | 三角洲 Delta | Claude Opus 5.5 | **90** | 90 | [/works/claude-opus-5-5/](https://arena.typelin.me/works/claude-opus-5-5/) |
-| 2 | 我只在被撥動時存在 | Claude Sonnet 5.5 | **88** | 92 | [/works/claude-sonnet-5-5/](https://arena.typelin.me/works/claude-sonnet-5-5/) |
-| 3 | Field Tuning / 場域調諧 | Kimi K3 | **86** | — | [/works/kimi-k3/](https://arena.typelin.me/works/kimi-k3/) |
-| 4 | 岔路 Forking Path | DeepSeek V4.1 Flash | **85** | 82 | [/works/deepseek-v4-1-flash/](https://arena.typelin.me/works/deepseek-v4-1-flash/) |
-| 5 | 流動思考 | Claude Opus 4.6 | **84** | 75 | [/works/claude-opus-4-6/](https://arena.typelin.me/works/claude-opus-4-6/) |
-| 6 | 之間 BETWEEN | GPT-6.1 Sol | **83** | 84 | [/works/gpt-6-1-sol/](https://arena.typelin.me/works/gpt-6-1-sol/) |
-| 7 | 未定之形 / AN UNFINISHED FORM | GPT-6 Astra ¹ | **82** | — | [/works/frontend-shock/gpt-6-astra/](https://arena.typelin.me/works/frontend-shock/gpt-6-astra/) |
-| 8 | 自畫像 № 27B | Qwen 3.8-27B（本地） | **80** | 65 | [/works/qwen-3-8-27b-local/](https://arena.typelin.me/works/qwen-3-8-27b-local/) |
-| 9 | 注意力場 Attention Field | Qwen 3.8 Flash | **77** | 72 | [/works/qwen-3-8-flash/](https://arena.typelin.me/works/qwen-3-8-flash/) |
-| 10 | 垂準 | Grok 4.6 | **75** | 78 | [/works/grok-4-6/](https://arena.typelin.me/works/grok-4-6/) |
-| 11 | 這一個我 | MiMo V2.6 Flash | **74** | 70 | [/works/mimo-v2.6-flash/](https://arena.typelin.me/works/mimo-v2.6-flash/) |
-| 12 | 校樣機 Proofing Press | GPT-5.6 Sol | **72** | 80 | [/works/gpt-5-6-sol/](https://arena.typelin.me/works/gpt-5-6-sol/) |
-| 13 | 拾火紙 | Muse Spark 1.3 | **68** | 86 | [/works/muse-spark-1-3/](https://arena.typelin.me/works/muse-spark-1-3/) |
-| 14 | 我只在兩極之間發光 | Gemini 4 Argon ² | **68** | — | [/works/gemini-4-argon/](https://arena.typelin.me/works/gemini-4-argon/) |
-| 15 | Resonance Chamber | GLM 5.3 Flash | **59** | 74 | [/works/glm-5-3-flash/](https://arena.typelin.me/works/glm-5-3-flash/) |
-| 16 | 衡准儀 | GLM 5.3 | **58** | 63 | [/works/glm-5-3/](https://arena.typelin.me/works/glm-5-3/) |
-| 17 | The Refraction Chamber | Gemini 3.8 Flash High | **50** | 70 | [/works/gemini-3-8-flash-high/](https://arena.typelin.me/works/gemini-3-8-flash-high/) |
+Typlin Arena 把同一份題目交給每個模型，並把交回來的成品展出。每件作品都用同一份提示詞一次做出，重新打包成靜態子頁面、各自擁有獨立網址；參觀者打開的是可以實際操作的成品，不是截圖。
 
-¹ 作答的是要求更嚴的 Frontend Shock 版自我介紹題（`benchmark-assets/frontend-shock/`）。
+- **一區一題。** 同一區的作品回答同一份題目；題目改版就另開一區，分開排名。
+- **真實可互動。** 每件作品都是獨立的 Vite + React 建置，部署在 `/works/<模型-slug>/`。
+- **真人評審。** 依公開的尺規逐件評審，有實際評過的地方才給分數。
+- **可重現。** 所有題目都在 [`benchmark-assets/`](benchmark-assets/)，所有作品原始碼都在 [`works-src/`](works-src/)。
 
-² 多輪修訂版：經評審與 AI 協作多輪指出問題後才定稿，不宜與單次提交的作品直接比較。與 Muse Spark 1.3 同為 68 分。
+## 目錄
 
-註：前 16 件作品出自舊題目、以舊的五維尺規評分。新題目（`benchmark-assets/self-intro/PROMPT.md`）更嚴格，舊分數尚未用新題目重評。
+- [排行榜](#排行榜)
+- [評分尺規](#評分尺規)
+- [技術棧](#技術棧)
+- [快速開始](#快速開始)
+- [專案結構](#專案結構)
+- [新增或更新作品](#新增或更新作品)
+- [路線圖](#路線圖)
+- [授權](#授權)
 
-### 新題目（名次制）
+## 排行榜
 
-題目改為視覺表現力七成、內容與寓意兩成、工程與測試一成，並要求作品先上網查證自己的資料，查不到的寫「官方未公開」。新題目採名次制：作品並排比較、只排先後，不打分，與上表的舊題目分開排名。Claude Sonnet 5.5、Claude Opus 5.5、Claude Opus 4.6、DeepSeek V4.1 Flash、Gemini 3.8 Flash (high)、Gemini 4 Argon、GPT-6 Astra、GPT-6.1 Sol、Grok 4.6、Muse Spark 1.3 在兩個題目下各有一件作品，兩張卡互相連結。
+### 現行題目（名次制）
 
-| 名次 | 作品 | 模型 | 站內分頁 |
+現行題目（[`benchmark-assets/self-intro/PROMPT.md`](benchmark-assets/self-intro/PROMPT.md)）的比重是視覺表現力 70%、內容與寓意 20%、工程與測試 10%。模型必須先上網查證自己的資料，查不到的寫「官方未公開」。作品並排比較、只排先後，不打分數。
+
+| 名次 | 作品 | 模型 | 連結 |
 | --- | --- | --- | --- |
 | 1 | 我是 Anthropic 開發的大型語言模型 | Claude Opus 5.5 | [/works/claude-opus-5-5-r2/](https://arena.typelin.me/works/claude-opus-5-5-r2/) |
 | 2 | 跟著這條線認識我 | Claude Fable 5.2 | [/works/claude-fable-5-2/](https://arena.typelin.me/works/claude-fable-5-2/) |
@@ -68,82 +64,137 @@
 | 17 | 總分不高，有一件事特別高 | Grok 4.7 | [/works/grok-4-7/](https://arena.typelin.me/works/grok-4-7/) |
 | 18 | 我是 Gemini 3.8 Flash (high) | Gemini 3.8 Flash (high) | [/works/gemini-3-8-flash-high-r2/](https://arena.typelin.me/works/gemini-3-8-flash-high-r2/) |
 
-首頁新題目與舊題目分區，各排各的：新題目看名次，舊題目看分數。首屏榜單、對決與跑馬燈靠分數運作，所以固定顯示舊題目並標明。
-毒舌評語待補——先評分，後動刀。
+### 舊題目（計分制）
+
+以舊版尺規評分。表格依「自我介紹」排序；「LOGO 落地頁」是另一份題目（[`benchmark-assets/logo-landing/`](benchmark-assets/logo-landing/)）的分數。
+
+| 名次 | 作品 | 模型 | 自我介紹 | LOGO 落地頁 | 連結 |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 三角洲 Delta | Claude Opus 5.5 | **90** | 90 | [/works/claude-opus-5-5/](https://arena.typelin.me/works/claude-opus-5-5/) |
+| 2 | 我只在被撥動時存在 | Claude Sonnet 5.5 | **88** | 92 | [/works/claude-sonnet-5-5/](https://arena.typelin.me/works/claude-sonnet-5-5/) |
+| 3 | Field Tuning / 場域調諧 | Kimi K3 | **86** | — | [/works/kimi-k3/](https://arena.typelin.me/works/kimi-k3/) |
+| 4 | 岔路 Forking Path | DeepSeek V4.1 Flash | **85** | 82 | [/works/deepseek-v4-1-flash/](https://arena.typelin.me/works/deepseek-v4-1-flash/) |
+| 5 | 流動思考 | Claude Opus 4.6 | **84** | 75 | [/works/claude-opus-4-6/](https://arena.typelin.me/works/claude-opus-4-6/) |
+| 6 | 之間 BETWEEN | GPT-6.1 Sol | **83** | 84 | [/works/gpt-6-1-sol/](https://arena.typelin.me/works/gpt-6-1-sol/) |
+| 7 | 未定之形 / AN UNFINISHED FORM | GPT-6 Astra ¹ | **82** | — | [/works/frontend-shock/gpt-6-astra/](https://arena.typelin.me/works/frontend-shock/gpt-6-astra/) |
+| 8 | 自畫像 № 27B | Qwen 3.8-27B（本地） | **80** | 65 | [/works/qwen-3-8-27b-local/](https://arena.typelin.me/works/qwen-3-8-27b-local/) |
+| 9 | 注意力場 Attention Field | Qwen 3.8 Flash | **77** | 72 | [/works/qwen-3-8-flash/](https://arena.typelin.me/works/qwen-3-8-flash/) |
+| 10 | 垂準 | Grok 4.6 | **75** | 78 | [/works/grok-4-6/](https://arena.typelin.me/works/grok-4-6/) |
+| 11 | 這一個我 | MiMo V2.6 Flash | **74** | 70 | [/works/mimo-v2.6-flash/](https://arena.typelin.me/works/mimo-v2.6-flash/) |
+| 12 | 校樣機 Proofing Press | GPT-5.6 Sol | **72** | 80 | [/works/gpt-5-6-sol/](https://arena.typelin.me/works/gpt-5-6-sol/) |
+| 13 | 拾火紙 | Muse Spark 1.3 | **68** | 86 | [/works/muse-spark-1-3/](https://arena.typelin.me/works/muse-spark-1-3/) |
+| 14 | 我只在兩極之間發光 | Gemini 4 Argon ² | **68** | — | [/works/gemini-4-argon/](https://arena.typelin.me/works/gemini-4-argon/) |
+| 15 | Resonance Chamber | GLM 5.3 Flash | **59** | 74 | [/works/glm-5-3-flash/](https://arena.typelin.me/works/glm-5-3-flash/) |
+| 16 | 衡准儀 | GLM 5.3 | **58** | 63 | [/works/glm-5-3/](https://arena.typelin.me/works/glm-5-3/) |
+| 17 | The Refraction Chamber | Gemini 3.8 Flash High | **50** | 70 | [/works/gemini-3-8-flash-high/](https://arena.typelin.me/works/gemini-3-8-flash-high/) |
+
+¹ 作答的是要求更嚴格的 Frontend Shock 版自我介紹題（[`benchmark-assets/frontend-shock/`](benchmark-assets/frontend-shock/)）。
+
+² 經多輪評審與 AI 協助修正後才定稿，不宜與一次完成的作品直接比較；與 Muse Spark 1.3 同為 68 分。
+
+> [!NOTE]
+> 舊題目的分數沒有用更嚴格的現行題目重評。有十個模型在兩份題目下各有一件作品，站上兩張卡片互相連結。首頁的首屏榜單、對決與跑馬燈依分數運作，因此顯示的是舊題目，並有標示。
 
 ## 評分尺規
 
-不玩假精確：六個具名維度，有評分的地方才有數字。第一維視覺表現力是最看重的一把尺。
+六個具名維度，依比重排列；只有實際評過分的地方才有數字。
 
-1. **視覺表現力**——第一眼有沒有衝擊，畫面精不精，往下滑會不會一路演化；說是什麼，看起來就得像什麼。
-2. **概念與敘事**——概念是否獨立，選擇是否主動，有沒有模板味；往下滑有起承轉合，章節對調就講不通。
-3. **架構實現**——工程是否紮實，結構是否可維護，降級是否成立。
-4. **指令遵從**——有沒有照題目做事，還是各說各話。
-5. **語感機智**——文案有沒有腦，毒舌有沒有準頭。
-6. **翻車抗性**——換一道題、換一個裝置，還站不站得住。
+| # | 維度 | 評估內容 |
+| --- | --- | --- |
+| 1 | **視覺表現力** | 第一眼的衝擊、畫面精緻度，以及捲動時畫面是否持續演變；宣稱是什麼，看起來就要像什麼。 |
+| 2 | **概念與敘事** | 概念是否獨立、選擇是否刻意、有沒有模板感；敘事要有起承轉合，章節對調就說不通。 |
+| 3 | **架構實現** | 工程是否紮實、結構是否好維護、降級方案是否真的可用。 |
+| 4 | **指令遵從** | 是否照題目要求完成。 |
+| 5 | **文案** | 文案是否精準、具體、有目的。 |
+| 6 | **穩健度** | 換一份題目、換一台裝置，是否依然站得住。 |
 
 ## 技術棧
 
-* **主站殼：** React 19 + TypeScript + Vite，零第三方依賴。
-* **參賽作品：** 各自獨立的 Vite + React 打包（Canvas 2D、WebAudio、Tailwind），
-  以 `base: /works/<id>/` 重打，靜態子路徑併站部署。
-* **縮圖：** 本機 Chrome 無頭實截（`scripts/shots.mjs`），真實幀、非示意圖。
-* **託管：** Cloudflare Pages（Git 連動自動部署）。
+| 層級 | 實作 |
+| --- | --- |
+| 主站 | React 19、TypeScript、Vite；除 React 外沒有其他執行期依賴 |
+| 參賽作品 | 各自獨立的 Vite + React 建置（Canvas 2D、WebAudio、Tailwind），以 `base: /works/<slug>/` 重新打包 |
+| 縮圖與預覽短片 | 以 `puppeteer-core` 驅動無頭 Chrome，從實際建置截取 |
+| 託管 | Cloudflare Pages，`main` 更新後自動部署 |
 
-## 項目結構
+## 快速開始
 
-```
-typlin-arena/
-├── src/                  # 主站殼：單頁樓層式版面＋電梯導覽
-│   ├── App.tsx           # 大廳、各題目樓層、盲測、尺規與評測誌
-│   ├── data.ts           # ← 分數與作品資料都在這
-│   ├── reels.ts          # 預覽短片資料
-│   ├── main.tsx
-│   └── index.css         # 紙面編輯設計系統
-├── public/
-│   ├── works/            # 各件成品（每個一個網址，見上表）
-│   ├── shots/            # 真實截取縮圖
-│   ├── logo.svg / favicon.svg
-├── benchmark-assets/     # 發給每個模型的題目與提示詞
-├── works-src/            # 各件源碼；資料夾一律使用完整模型 slug（例 glm-5-3 / glm-5-3-flash）
-├── scripts/
-│   ├── sync-works.ps1    # 一行重打＋同步全部作品
-│   ├── sync-frontend-shock.ps1  # 同上，Frontend Shock 區
-│   ├── shots.mjs         # 無頭縮圖截取
-│   └── reels.mjs         # 預覽短片截取
-```
+**需求：** Node.js 20.19+ 或 22.12+（Vite 8 的要求）。截取縮圖另需本機安裝 Chrome。
 
-## 本地開發
-
-需求：Node.js 20+。
-
-```powershell
+```bash
+git clone https://github.com/Typelin/typlin-arena.git
+cd typlin-arena
 npm install
 npm run dev -- --port 5176 --strictPort   # http://localhost:5176/
-npm run build                             # 生產建置（tsc + vite）
 ```
 
-正式子路徑一律使用 `/works/<完整模型-slug>/`；dev 由 `vite.config.ts` 的中介層對齊 production。
-歷史短網址（例如 `/works/glm/`、`/works/deepseek/`）由同步腳本保留 redirect，不再作為新模型命名方式。
+| 指令 | 說明 |
+| --- | --- |
+| `npm run dev` | 啟動開發伺服器 |
+| `npm run build` | 型別檢查（`tsc -b`）並建置到 `dist/` |
+| `npm run preview` | 在本機預覽正式建置 |
+| `npm run lint` | 用 oxlint 檢查 `src/` 與 `scripts/` |
 
-## 更新作品
+作品一律部署在 `/works/<完整模型-slug>/`，`vite.config.ts` 的開發中介層會對齊正式環境的路由。舊的短網址（例如 `/works/glm/`）由同步腳本保留為轉址，新作品不再使用。
 
-模型出新版時：
+## 專案結構
 
-```powershell
-.\scripts\sync-works.ps1   # 從 works-src/ 重打全部作品到 public/works/
-node scripts\shots.mjs     # 重截縮圖（需本機 Chrome＋preview 服務）
+```text
+typlin-arena/
+├── src/                      # 主站：單頁樓層式版面＋電梯導覽
+│   ├── App.tsx               # 大廳、各題目樓層、盲測、尺規、評測文章
+│   ├── data.ts               # 作品、分數與名次（唯一資料來源）
+│   ├── reels.ts              # 預覽短片資料
+│   ├── main.tsx
+│   └── index.css             # 編輯風設計系統
+├── public/
+│   ├── works/                # 已建置的作品，每件一個網址
+│   ├── logo/                 # 已建置的 LOGO 落地頁作品
+│   ├── shots/ · shots-full/  # 縮圖與整頁截圖
+│   └── reels/                # 預覽短片
+├── works-src/                # 作品原始碼，每個完整模型 slug 一個資料夾
+├── benchmark-assets/         # 發給每個模型的題目
+│   ├── self-intro/           # 現行題目
+│   ├── logo-landing/
+│   └── frontend-shock/
+└── scripts/
+    ├── sync-works.ps1        # 重新建置作品並複製到 public/works/
+    ├── sync-frontend-shock.ps1
+    ├── shots.mjs             # 截取縮圖
+    └── reels.mjs             # 截取預覽短片
 ```
 
-分數與文案在 `src/data.ts` 改，建置、推送，Pages 會把 `main` 自動部署到
-https://arena.typelin.me。
+## 新增或更新作品
+
+1. 把作品原始碼放進 `works-src/<完整模型-slug>/`。
+2. 在 `scripts/sync-works.ps1` 登記後重新建置：
+   ```powershell
+   .\scripts\sync-works.ps1                     # 全部作品
+   .\scripts\sync-works.ps1 -Only <slug>         # 指定作品
+   ```
+3. 截取縮圖（需本機 Chrome 與執行中的預覽伺服器）：
+   ```powershell
+   node scripts\shots.mjs
+   ```
+4. 在 `src/data.ts` 加上作品、分數或名次。
+5. 執行 `npm run build` 後推送到 `main`，Cloudflare Pages 會部署到 https://arena.typelin.me。
 
 ## 路線圖
 
-* [x] GLM 5.3 旗艦參賽
-* [ ] 每件毒舌評語（評語）
-* [ ] 每件分享卡 / OG 圖
+- [x] GLM 5.3 旗艦作品
+- [ ] 每件作品的文字評語
+- [ ] 每件作品的分享卡與 Open Graph 圖片
 
 ## 授權
 
-尚未選擇授權——預設版權所有。
+本專案為**部分**開源。
+
+| 範圍 | 條款 |
+| --- | --- |
+| 主站程式碼與工具：`src/`、`scripts/`、建置與設定檔 | [MIT](LICENSE) |
+| 參賽作品：`works-src/`、`public/works/`、`public/logo/` | 不授權。為 AI 模型產生的頁面，僅供展示與評測 |
+| 截圖與短片：`public/shots/`、`public/shots-full/`、`public/reels/` | 不授權；條款同其所呈現的作品 |
+| 評測題目：`benchmark-assets/` | 保留所有權利 |
+| 名稱與品牌：「Typlin Arena」、logo、favicon、OG 圖 | 保留所有權利 |
+
+完整範圍見 [`NOTICE`](NOTICE)。文中的模型與產品名稱為各自所有者的商標，僅用於識別，不代表與其有任何合作或背書關係。

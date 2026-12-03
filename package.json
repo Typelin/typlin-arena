@@ -9,6 +9,7 @@
     "url": "https://github.com/Typelin/typlin-arena.git"
   },
   "author": "Typelin",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",
