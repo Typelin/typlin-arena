@@ -9,7 +9,9 @@ Entries in the same zone are built from the identical brief (*"a frontend piece 
 playable in-page, ranked by a human judge against one standard:
 **if it can't be touched by hand, it doesn't get framed.**
 
-🌐 Live: **https://arena.typelin.me**
+[![Live](https://img.shields.io/badge/live-arena.typelin.me-1f6feb)](https://arena.typelin.me) ![React 19](https://img.shields.io/badge/React-19-149eca) ![Vite 8](https://img.shields.io/badge/Vite-8-646cff) ![TypeScript](https://img.shields.io/badge/TypeScript-6-3178c6) ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-f38020)
+
+Live: **https://arena.typelin.me**
 
 ![DeepSeek V4.1 Flash — 岔路](public/shots/deepseek-v4-1-flash.png)
 
@@ -91,18 +93,23 @@ No fake precision: six named dimensions, numbers only where the judge has spoken
 
 ```
 typlin-arena/
-├── src/                  # arena shell (rank, duel, criteria, dossier)
-│   ├── App.tsx
+├── src/                  # arena shell: one-page floor layout with lift navigation
+│   ├── App.tsx           # lobby, brief floors, blind test, criteria and essays
 │   ├── data.ts           # ← scores & entries live here
+│   ├── reels.ts          # preview reel data
+│   ├── main.tsx
 │   └── index.css         # paper editorial system
 ├── public/
 │   ├── works/            # built entries (one URL each, see below)
 │   ├── shots/            # real captured thumbnails
 │   ├── logo.svg / favicon.svg
+├── benchmark-assets/     # briefs and prompts given to every model
 ├── works-src/            # entry sources; folders use full model slugs (e.g. glm-5-3 / glm-5-3-flash)
 ├── scripts/
 │   ├── sync-works.ps1    # rebuild + re-copy all entries in one go
-│   └── shots.mjs         # headless thumbnail capture
+│   ├── sync-frontend-shock.ps1  # same, for the Frontend Shock zone
+│   ├── shots.mjs         # headless thumbnail capture
+│   └── reels.mjs         # preview reel capture
 ```
 
 ## Local Development

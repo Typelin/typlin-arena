@@ -1,7 +1,14 @@
 {
-  "name": "arena",
+  "name": "typlin-arena",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Same-prompt AI frontend benchmark: a live exhibition hall of model-built pages, judged by hand.",
+  "homepage": "https://arena.typelin.me",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Typelin/typlin-arena.git"
+  },
+  "author": "Typelin",
   "type": "module",
   "scripts": {
     "dev": "vite",

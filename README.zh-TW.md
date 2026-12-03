@@ -9,7 +9,9 @@
 站內直接動手試玩，真人按單一標準評分：
 **不能被手改變的東西，不裝幀。**
 
-🌐 線上展廳：**https://arena.typelin.me**
+[![Live](https://img.shields.io/badge/live-arena.typelin.me-1f6feb)](https://arena.typelin.me) ![React 19](https://img.shields.io/badge/React-19-149eca) ![Vite 8](https://img.shields.io/badge/Vite-8-646cff) ![TypeScript](https://img.shields.io/badge/TypeScript-6-3178c6) ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-f38020)
+
+線上展廳：**https://arena.typelin.me**
 
 ![DeepSeek V4.1 Flash — 岔路](public/shots/deepseek-v4-1-flash.png)
 
@@ -92,18 +94,23 @@
 
 ```
 typlin-arena/
-├── src/                  # 主站殼（排名、對決、尺規、評測誌）
-│   ├── App.tsx
+├── src/                  # 主站殼：單頁樓層式版面＋電梯導覽
+│   ├── App.tsx           # 大廳、各題目樓層、盲測、尺規與評測誌
 │   ├── data.ts           # ← 分數與作品資料都在這
+│   ├── reels.ts          # 預覽短片資料
+│   ├── main.tsx
 │   └── index.css         # 紙面編輯設計系統
 ├── public/
 │   ├── works/            # 各件成品（每個一個網址，見上表）
 │   ├── shots/            # 真實截取縮圖
 │   ├── logo.svg / favicon.svg
+├── benchmark-assets/     # 發給每個模型的題目與提示詞
 ├── works-src/            # 各件源碼；資料夾一律使用完整模型 slug（例 glm-5-3 / glm-5-3-flash）
 ├── scripts/
 │   ├── sync-works.ps1    # 一行重打＋同步全部作品
-│   └── shots.mjs         # 無頭縮圖截取
+│   ├── sync-frontend-shock.ps1  # 同上，Frontend Shock 區
+│   ├── shots.mjs         # 無頭縮圖截取
+│   └── reels.mjs         # 預覽短片截取
 ```
 
 ## 本地開發
